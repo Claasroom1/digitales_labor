@@ -1,0 +1,6 @@
+# offline geladene PhET-Simulationen (je 2–5 MB) nicht mit hochladen – jede Schule lädt sie selbst mit „Simulationen offline laden.bat“
+offline/
+
+# interne Planung und Bildschirmfotos nicht veroeffentlichen
+Medien-Plan.md
+Bildschirmfotos/
